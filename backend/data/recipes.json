@@ -1,0 +1,621 @@
+[
+  {
+    "name": "Scrambled Eggs with Onions",
+    "ingredients": ["eggs", "onions", "butter", "salt", "pepper"],
+    "instructions": [
+      "Chop onions finely",
+      "Heat butter in a pan",
+      "Sauté onions until translucent",
+      "Beat eggs in a bowl",
+      "Add eggs to pan and scramble gently",
+      "Season with salt and pepper",
+      "Serve hot"
+    ],
+    "description": "A simple and delicious breakfast dish with caramelized onions"
+  },
+  {
+    "name": "Cheese and Onion Omelette",
+    "ingredients": ["eggs", "onions", "cheese", "butter", "salt", "pepper"],
+    "instructions": [
+      "Chop onions and grate cheese",
+      "Beat eggs with salt and pepper",
+      "Heat butter in a non-stick pan",
+      "Sauté onions until soft",
+      "Pour beaten eggs over onions",
+      "Add cheese on top",
+      "Fold omelette in half",
+      "Cook until cheese melts"
+    ],
+    "description": "A classic omelette with the perfect combination of cheese and onions"
+  },
+  {
+    "name": "Chicken Fried Rice",
+    "ingredients": ["chicken", "rice", "onions", "eggs", "soy sauce", "vegetable oil", "garlic", "peas"],
+    "instructions": [
+      "Cook rice and let it cool",
+      "Cut chicken into small pieces",
+      "Heat oil in a large pan or wok",
+      "Cook chicken until golden brown",
+      "Add chopped onions and garlic",
+      "Push ingredients to one side, scramble eggs in the other side",
+      "Add rice and mix everything together",
+      "Add soy sauce and peas",
+      "Stir fry for 2-3 minutes"
+    ],
+    "description": "A flavorful fried rice dish with tender chicken and vegetables"
+  },
+  {
+    "name": "Margherita Pizza",
+    "ingredients": ["pizza dough", "tomatoes", "mozzarella cheese", "basil", "olive oil", "salt"],
+    "instructions": [
+      "Preheat oven to 450°F",
+      "Roll out pizza dough",
+      "Spread tomato sauce on dough",
+      "Add sliced mozzarella cheese",
+      "Top with fresh basil leaves",
+      "Drizzle with olive oil",
+      "Bake for 12-15 minutes until crust is golden"
+    ],
+    "description": "A classic Italian pizza with fresh tomatoes, mozzarella, and basil"
+  },
+  {
+    "name": "Caprese Salad",
+    "ingredients": ["tomatoes", "mozzarella cheese", "basil", "olive oil", "balsamic vinegar", "salt", "pepper"],
+    "instructions": [
+      "Slice tomatoes and mozzarella into rounds",
+      "Arrange alternating slices on a plate",
+      "Tear fresh basil leaves and scatter on top",
+      "Drizzle with olive oil and balsamic vinegar",
+      "Season with salt and pepper",
+      "Serve immediately"
+    ],
+    "description": "A refreshing Italian salad showcasing fresh tomatoes and mozzarella"
+  },
+  {
+    "name": "Chicken Alfredo Pasta",
+    "ingredients": ["chicken", "pasta", "heavy cream", "parmesan cheese", "butter", "garlic", "salt", "pepper"],
+    "instructions": [
+      "Cook pasta according to package directions",
+      "Season and cook chicken until golden",
+      "Melt butter in a large pan",
+      "Add minced garlic and cook for 1 minute",
+      "Add heavy cream and bring to simmer",
+      "Add grated parmesan cheese",
+      "Add cooked pasta and chicken",
+      "Toss until well coated",
+      "Season with salt and pepper"
+    ],
+    "description": "A creamy and indulgent pasta dish with tender chicken"
+  },
+  {
+    "name": "Vegetable Stir Fry",
+    "ingredients": ["mixed vegetables", "soy sauce", "garlic", "ginger", "vegetable oil", "onions", "bell peppers"],
+    "instructions": [
+      "Cut all vegetables into bite-sized pieces",
+      "Heat oil in a wok or large pan",
+      "Add minced garlic and ginger",
+      "Add onions and bell peppers first",
+      "Add remaining vegetables",
+      "Stir fry for 3-4 minutes",
+      "Add soy sauce",
+      "Continue cooking for 2 minutes",
+      "Serve hot over rice"
+    ],
+    "description": "A healthy and colorful vegetable stir fry with Asian flavors"
+  },
+  {
+    "name": "Tomato Basil Soup",
+    "ingredients": ["tomatoes", "basil", "onions", "garlic", "vegetable broth", "heavy cream", "olive oil", "salt", "pepper"],
+    "instructions": [
+      "Chop tomatoes and onions",
+      "Heat olive oil in a large pot",
+      "Sauté onions and garlic until soft",
+      "Add chopped tomatoes",
+      "Add vegetable broth and bring to boil",
+      "Simmer for 20 minutes",
+      "Add fresh basil leaves",
+      "Blend soup until smooth",
+      "Add heavy cream and season with salt and pepper"
+    ],
+    "description": "A creamy and comforting soup with the classic tomato and basil combination"
+  },
+  {
+    "name": "Egg Fried Rice",
+    "ingredients": ["eggs", "rice", "onions", "soy sauce", "vegetable oil", "garlic", "peas", "carrots"],
+    "instructions": [
+      "Cook rice and let it cool completely",
+      "Heat oil in a large pan",
+      "Scramble eggs and set aside",
+      "Sauté chopped onions and garlic",
+      "Add diced carrots and peas",
+      "Add cold rice and break up clumps",
+      "Add scrambled eggs back to pan",
+      "Add soy sauce and stir fry for 3-4 minutes"
+    ],
+    "description": "A simple and satisfying fried rice with scrambled eggs and vegetables"
+  },
+  {
+    "name": "Chicken and Rice Casserole",
+    "ingredients": ["chicken", "rice", "onions", "mushrooms", "chicken broth", "cheese", "salt", "pepper", "thyme"],
+    "instructions": [
+      "Preheat oven to 375°F",
+      "Cut chicken into bite-sized pieces",
+      "Sauté onions and mushrooms",
+      "Mix rice with chicken broth",
+      "Layer rice mixture in casserole dish",
+      "Add chicken pieces on top",
+      "Add sautéed vegetables",
+      "Sprinkle with cheese and thyme",
+      "Cover and bake for 45 minutes"
+    ],
+    "description": "A comforting one-dish meal with tender chicken and fluffy rice"
+  },
+  {
+    "name": "Ghee Rice",
+    "ingredients": ["rice", "ghee", "onions", "garlic", "cumin seeds", "bay leaves", "salt", "water"],
+    "instructions": [
+      "Wash rice and soak for 15 minutes",
+      "Heat ghee in a pot",
+      "Add cumin seeds and bay leaves",
+      "Add sliced onions and sauté until golden",
+      "Add minced garlic and cook for 1 minute",
+      "Add drained rice and stir for 2 minutes",
+      "Add water and salt",
+      "Bring to boil, then cover and simmer for 15 minutes",
+      "Let it rest for 5 minutes before serving"
+    ],
+    "description": "A fragrant and aromatic rice dish cooked with ghee and traditional Indian spices"
+  },
+  {
+    "name": "Jeera Rice",
+    "ingredients": ["rice", "ghee", "cumin seeds", "onions", "green chilies", "coriander leaves", "salt", "water"],
+    "instructions": [
+      "Cook rice and let it cool",
+      "Heat ghee in a pan",
+      "Add cumin seeds and let them crackle",
+      "Add sliced onions and green chilies",
+      "Sauté until onions are golden",
+      "Add cooked rice and mix gently",
+      "Season with salt",
+      "Garnish with fresh coriander leaves",
+      "Serve hot"
+    ],
+    "description": "A simple and flavorful rice dish with cumin and ghee, perfect as a side dish"
+  },
+  {
+    "name": "Curd Rice",
+    "ingredients": ["rice", "curd", "onions", "green chilies", "ginger", "curry leaves", "mustard seeds", "salt", "oil"],
+    "instructions": [
+      "Cook rice and let it cool completely",
+      "Mix curd with the cooled rice",
+      "Add salt and mix well",
+      "Heat oil in a pan",
+      "Add mustard seeds and let them crackle",
+      "Add curry leaves, chopped onions, green chilies, and ginger",
+      "Sauté for 2-3 minutes",
+      "Add this tempering to the curd rice",
+      "Mix well and serve chilled"
+    ],
+    "description": "A cooling and refreshing South Indian rice dish perfect for hot weather"
+  },
+  {
+    "name": "Spiced Curd Rice",
+    "ingredients": ["rice", "curd", "onions", "tomatoes", "green chilies", "ginger", "turmeric", "cumin powder", "salt", "oil"],
+    "instructions": [
+      "Cook rice and let it cool",
+      "Mix curd with rice and add salt",
+      "Heat oil in a pan",
+      "Add chopped onions and sauté until golden",
+      "Add chopped tomatoes and cook until soft",
+      "Add green chilies, ginger, turmeric, and cumin powder",
+      "Mix the tempering with curd rice",
+      "Garnish with fresh coriander leaves",
+      "Serve at room temperature"
+    ],
+    "description": "A flavorful variation of curd rice with aromatic spices"
+  },
+  {
+    "name": "Fruit Curd Rice",
+    "ingredients": ["rice", "curd", "grapes", "pomegranate", "banana", "sugar", "salt", "cashews", "raisins"],
+    "instructions": [
+      "Cook rice and let it cool",
+      "Mix curd with rice and add salt",
+      "Add a pinch of sugar for sweetness",
+      "Chop grapes and banana into small pieces",
+      "Add pomegranate seeds",
+      "Mix fruits with the curd rice",
+      "Garnish with cashews and raisins",
+      "Chill in refrigerator for 30 minutes",
+      "Serve cold"
+    ],
+    "description": "A sweet and fruity version of curd rice, perfect as a dessert or snack"
+  },
+  {
+    "name": "Tomato Rice",
+    "ingredients": ["rice", "tomatoes", "onions", "garlic", "ginger", "green chilies", "turmeric", "cumin seeds", "mustard seeds", "curry leaves", "salt", "oil"],
+    "instructions": [
+      "Cook rice and let it cool",
+      "Chop tomatoes, onions, garlic, and ginger",
+      "Heat oil in a pan",
+      "Add mustard seeds and cumin seeds",
+      "Add curry leaves and let them crackle",
+      "Add chopped onions and sauté until golden",
+      "Add garlic, ginger, and green chilies",
+      "Add chopped tomatoes and cook until soft",
+      "Add turmeric and salt",
+      "Add cooked rice and mix gently",
+      "Cook for 2-3 minutes on low heat",
+      "Garnish with fresh coriander leaves",
+      "Serve hot"
+    ],
+    "description": "A flavorful South Indian rice dish with tangy tomatoes and aromatic spices"
+  },
+  {
+    "name": "Tomato Fried Rice",
+    "ingredients": ["rice", "tomatoes", "onions", "garlic", "eggs", "soy sauce", "vegetable oil", "salt", "pepper", "green onions"],
+    "instructions": [
+      "Cook rice and let it cool completely",
+      "Chop tomatoes and onions",
+      "Heat oil in a large pan or wok",
+      "Scramble eggs and set aside",
+      "Sauté onions and garlic until fragrant",
+      "Add chopped tomatoes and cook until soft",
+      "Add cooked rice and break up clumps",
+      "Add soy sauce and mix well",
+      "Add scrambled eggs back to pan",
+      "Season with salt and pepper",
+      "Garnish with chopped green onions",
+      "Serve hot"
+    ],
+    "description": "A delicious fried rice with fresh tomatoes and scrambled eggs"
+  },
+  {
+    "name": "Lemon Rice",
+    "ingredients": ["rice", "lemon", "onions", "green chilies", "ginger", "curry leaves", "mustard seeds", "turmeric", "salt", "oil"],
+    "instructions": [
+      "Cook rice and let it cool completely",
+      "Heat oil in a pan",
+      "Add mustard seeds and let them crackle",
+      "Add curry leaves, chopped onions, green chilies, and ginger",
+      "Sauté until onions are golden",
+      "Add turmeric and salt",
+      "Add cooked rice and mix gently",
+      "Squeeze fresh lemon juice over the rice",
+      "Mix well and cook for 2-3 minutes",
+      "Garnish with fresh coriander leaves",
+      "Serve hot or at room temperature"
+    ],
+    "description": "A tangy and refreshing South Indian rice dish with fresh lemon flavor"
+  },
+  {
+    "name": "Lemon Fried Rice",
+    "ingredients": ["rice", "lemon", "onions", "garlic", "eggs", "soy sauce", "vegetable oil", "salt", "pepper", "green onions"],
+    "instructions": [
+      "Cook rice and let it cool completely",
+      "Chop onions and garlic",
+      "Heat oil in a large pan or wok",
+      "Scramble eggs and set aside",
+      "Sauté onions and garlic until fragrant",
+      "Add cooked rice and break up clumps",
+      "Add soy sauce and mix well",
+      "Add scrambled eggs back to pan",
+      "Squeeze fresh lemon juice over the rice",
+      "Season with salt and pepper",
+      "Garnish with chopped green onions",
+      "Serve hot"
+    ],
+    "description": "A zesty fried rice with fresh lemon and scrambled eggs"
+  },
+  {
+    "name": "Lemon Herb Rice",
+    "ingredients": ["rice", "lemon", "herbs", "onions", "garlic", "olive oil", "salt", "pepper", "parsley"],
+    "instructions": [
+      "Cook rice according to package directions",
+      "Heat olive oil in a pan",
+      "Sauté chopped onions and garlic until soft",
+      "Add cooked rice and mix gently",
+      "Add fresh herbs (thyme, rosemary, or parsley)",
+      "Squeeze fresh lemon juice over the rice",
+      "Season with salt and pepper",
+      "Garnish with fresh parsley",
+      "Serve warm"
+    ],
+    "description": "A fragrant rice dish with fresh lemon and aromatic herbs"
+  },
+  {
+    "name": "Mutton Biryani",
+    "ingredients": ["mutton", "rice", "onions", "yogurt", "ginger", "garlic", "green chilies", "bay leaves", "cinnamon", "cardamom", "cloves", "saffron", "milk", "oil", "salt"],
+    "instructions": [
+      "Marinate mutton with yogurt, ginger, garlic, and spices for 2 hours",
+      "Soak rice for 30 minutes",
+      "Heat oil in a large pot",
+      "Add whole spices and bay leaves",
+      "Add sliced onions and cook until golden",
+      "Add marinated mutton and cook until tender",
+      "Layer half the rice over the mutton",
+      "Add saffron milk and remaining rice",
+      "Cover and cook on low heat for 20 minutes",
+      "Serve hot with raita"
+    ],
+    "description": "Aromatic mutton biryani with fragrant basmati rice"
+  },
+  {
+    "name": "Mutton Pulao",
+    "ingredients": ["mutton", "rice", "onions", "ginger", "garlic", "green chilies", "cinnamon", "cardamom", "bay leaves", "cumin", "turmeric", "red chili powder", "oil", "salt"],
+    "instructions": [
+      "Cut mutton into small pieces",
+      "Heat oil in a pressure cooker",
+      "Add whole spices and bay leaves",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add mutton and cook until brown",
+      "Add spices and cook for 2 minutes",
+      "Add rice and water",
+      "Pressure cook for 2 whistles",
+      "Let it rest for 10 minutes before serving"
+    ],
+    "description": "Simple and flavorful mutton pulao"
+  },
+  {
+    "name": "Mutton Curry with Rice",
+    "ingredients": ["mutton", "rice", "onions", "tomatoes", "ginger", "garlic", "green chilies", "coriander powder", "cumin powder", "turmeric", "red chili powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Cook rice and keep aside",
+      "Heat oil in a pan",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add mutton and cook until brown",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add water and simmer until mutton is tender",
+      "Garnish with fresh coriander",
+      "Serve hot with rice"
+    ],
+    "description": "Spicy mutton curry served with steamed rice"
+  },
+  {
+    "name": "Beef Biryani",
+    "ingredients": ["beef", "rice", "onions", "yogurt", "ginger", "garlic", "green chilies", "bay leaves", "cinnamon", "cardamom", "cloves", "saffron", "milk", "oil", "salt"],
+    "instructions": [
+      "Marinate beef with yogurt, ginger, garlic, and spices for 2 hours",
+      "Soak rice for 30 minutes",
+      "Heat oil in a large pot",
+      "Add whole spices and bay leaves",
+      "Add sliced onions and cook until golden",
+      "Add marinated beef and cook until tender",
+      "Layer half the rice over the beef",
+      "Add saffron milk and remaining rice",
+      "Cover and cook on low heat for 20 minutes",
+      "Serve hot with raita"
+    ],
+    "description": "Aromatic beef biryani with fragrant basmati rice"
+  },
+  {
+    "name": "Fish Curry",
+    "ingredients": ["fish", "onions", "tomatoes", "ginger", "garlic", "green chilies", "coconut milk", "turmeric", "red chili powder", "coriander powder", "cumin powder", "curry leaves", "mustard seeds", "oil", "salt"],
+    "instructions": [
+      "Clean and cut fish into pieces",
+      "Heat oil in a pan",
+      "Add mustard seeds and curry leaves",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add coconut milk and bring to boil",
+      "Add fish pieces and simmer for 10 minutes",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Creamy South Indian fish curry with coconut milk"
+  },
+  {
+    "name": "Paneer Butter Masala",
+    "ingredients": ["paneer", "onions", "tomatoes", "ginger", "garlic", "cashews", "cream", "butter", "red chili powder", "turmeric", "garam masala", "sugar", "oil", "salt"],
+    "instructions": [
+      "Cut paneer into cubes and fry until golden",
+      "Blend onions, tomatoes, ginger, and garlic",
+      "Heat butter in a pan",
+      "Add the blended mixture and cook until oil separates",
+      "Add red chili powder, turmeric, and garam masala",
+      "Add cashew paste and cream",
+      "Add sugar and salt to taste",
+      "Add fried paneer and simmer for 5 minutes",
+      "Garnish with fresh cream and serve hot"
+    ],
+    "description": "Rich and creamy paneer in tomato-based gravy"
+  },
+  {
+    "name": "Dal Tadka",
+    "ingredients": ["lentils", "onions", "tomatoes", "ginger", "garlic", "green chilies", "cumin seeds", "mustard seeds", "turmeric", "red chili powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Cook lentils until soft",
+      "Heat oil in a pan",
+      "Add cumin and mustard seeds",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add cooked lentils and mix well",
+      "Simmer for 5 minutes",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Tempered lentil curry with aromatic spices"
+  },
+  {
+    "name": "Aloo Gobi",
+    "ingredients": ["potatoes", "cauliflower", "onions", "tomatoes", "ginger", "garlic", "green chilies", "turmeric", "red chili powder", "coriander powder", "cumin powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Cut potatoes and cauliflower into small pieces",
+      "Heat oil in a pan",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add potatoes and cook for 5 minutes",
+      "Add cauliflower and cook until tender",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Spicy potato and cauliflower curry"
+  },
+  {
+    "name": "Chana Masala",
+    "ingredients": ["chickpeas", "onions", "tomatoes", "ginger", "garlic", "green chilies", "coriander powder", "cumin powder", "turmeric", "red chili powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Soak chickpeas overnight and cook until soft",
+      "Heat oil in a pan",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add cooked chickpeas and mix well",
+      "Simmer for 10 minutes",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Spicy chickpea curry with aromatic spices"
+  },
+  {
+    "name": "Rajma Curry",
+    "ingredients": ["kidney beans", "onions", "tomatoes", "ginger", "garlic", "green chilies", "coriander powder", "cumin powder", "turmeric", "red chili powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Soak kidney beans overnight and cook until soft",
+      "Heat oil in a pan",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add cooked kidney beans and mix well",
+      "Simmer for 15 minutes",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Creamy kidney bean curry with rich gravy"
+  },
+  {
+    "name": "Biryani Rice",
+    "ingredients": ["rice", "onions", "ginger", "garlic", "green chilies", "bay leaves", "cinnamon", "cardamom", "cloves", "saffron", "milk", "oil", "salt"],
+    "instructions": [
+      "Soak rice for 30 minutes",
+      "Heat oil in a large pot",
+      "Add whole spices and bay leaves",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add rice and water",
+      "Add saffron milk",
+      "Cover and cook on low heat for 15 minutes",
+      "Let it rest for 10 minutes before serving"
+    ],
+    "description": "Fragrant basmati rice with aromatic spices"
+  },
+  {
+    "name": "Jeera Rice",
+    "ingredients": ["rice", "cumin seeds", "onions", "ginger", "garlic", "green chilies", "oil", "salt"],
+    "instructions": [
+      "Cook rice and let it cool",
+      "Heat oil in a pan",
+      "Add cumin seeds and let them crackle",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add cooked rice and mix gently",
+      "Season with salt",
+      "Cook for 2-3 minutes",
+      "Serve hot"
+    ],
+    "description": "Simple and flavorful cumin rice"
+  },
+  {
+    "name": "Vegetable Pulao",
+    "ingredients": ["rice", "mixed vegetables", "onions", "ginger", "garlic", "green chilies", "bay leaves", "cinnamon", "cardamom", "cumin", "turmeric", "oil", "salt"],
+    "instructions": [
+      "Cut mixed vegetables into small pieces",
+      "Heat oil in a pressure cooker",
+      "Add whole spices and bay leaves",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add vegetables and cook for 2 minutes",
+      "Add rice and water",
+      "Pressure cook for 2 whistles",
+      "Let it rest for 10 minutes before serving"
+    ],
+    "description": "Colorful rice dish with mixed vegetables"
+  },
+  {
+    "name": "Egg Curry",
+    "ingredients": ["eggs", "onions", "tomatoes", "ginger", "garlic", "green chilies", "coriander powder", "cumin powder", "turmeric", "red chili powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Boil eggs and peel them",
+      "Heat oil in a pan",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add water and bring to boil",
+      "Add boiled eggs and simmer for 10 minutes",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Spicy egg curry with rich tomato gravy"
+  },
+  {
+    "name": "Chicken Tikka Masala",
+    "ingredients": ["chicken", "onions", "tomatoes", "ginger", "garlic", "green chilies", "yogurt", "cream", "red chili powder", "turmeric", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Marinate chicken with yogurt and spices for 2 hours",
+      "Grill or pan-fry chicken until cooked",
+      "Blend onions, tomatoes, ginger, and garlic",
+      "Heat oil in a pan",
+      "Add the blended mixture and cook until oil separates",
+      "Add red chili powder, turmeric, and garam masala",
+      "Add cream and mix well",
+      "Add grilled chicken and simmer for 10 minutes",
+      "Garnish with fresh cream and serve hot"
+    ],
+    "description": "Creamy chicken tikka in tomato-based gravy"
+  },
+  {
+    "name": "Palak Paneer",
+    "ingredients": ["paneer", "spinach", "onions", "tomatoes", "ginger", "garlic", "green chilies", "cream", "butter", "turmeric", "red chili powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Cut paneer into cubes and fry until golden",
+      "Blanch spinach and blend to smooth paste",
+      "Heat butter in a pan",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add spinach paste and cream",
+      "Add fried paneer and simmer for 5 minutes",
+      "Serve hot with rice or roti"
+    ],
+    "description": "Creamy spinach curry with paneer"
+  },
+  {
+    "name": "Mushroom Curry",
+    "ingredients": ["mushrooms", "onions", "tomatoes", "ginger", "garlic", "green chilies", "coconut milk", "turmeric", "red chili powder", "coriander powder", "cumin powder", "curry leaves", "oil", "salt"],
+    "instructions": [
+      "Clean and slice mushrooms",
+      "Heat oil in a pan",
+      "Add curry leaves",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add mushrooms and cook for 5 minutes",
+      "Add coconut milk and simmer for 10 minutes",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Creamy mushroom curry with coconut milk"
+  },
+  {
+    "name": "Mixed Vegetable Curry",
+    "ingredients": ["mixed vegetables", "onions", "tomatoes", "ginger", "garlic", "green chilies", "coriander powder", "cumin powder", "turmeric", "red chili powder", "garam masala", "oil", "salt"],
+    "instructions": [
+      "Cut mixed vegetables into small pieces",
+      "Heat oil in a pan",
+      "Add sliced onions and cook until golden",
+      "Add ginger, garlic, and green chilies",
+      "Add tomatoes and cook until soft",
+      "Add all spices and cook for 2 minutes",
+      "Add mixed vegetables and cook for 5 minutes",
+      "Add water and simmer until vegetables are tender",
+      "Garnish with fresh coriander and serve hot"
+    ],
+    "description": "Hearty mixed vegetable curry with aromatic spices"
+  }
+]
